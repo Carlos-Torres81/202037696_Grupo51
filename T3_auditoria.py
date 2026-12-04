@@ -1,3 +1,4 @@
+# Autor: Andres Felipe Torres (aftorres9724-design)
 power_sdm = {
     "0x00": {
         "phase": "L1",
